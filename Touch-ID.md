@@ -20,3 +20,6 @@ from [https://www.apple.com/business/docs/iOS_Security_Guide.pdf](https://www.ap
 > With iOS 9, developers can require that Touch ID API operations don’t fall back to an application password or the device passcode. Along with the ability to retrieve a representation of the state of enrolled fingers, this allows Touch ID to be used as a second factor in security sensitive apps.
 
 from [https://www.apple.com/business/docs/iOS_Security_Guide.pdf](https://www.apple.com/business/docs/iOS_Security_Guide.pdf)
+
+## More information
+[https://support.apple.com/en-us/HT204587](https://support.apple.com/en-us/HT204587)
