@@ -21,5 +21,9 @@ from [https://www.apple.com/business/docs/iOS_Security_Guide.pdf](https://www.ap
 
 from [https://www.apple.com/business/docs/iOS_Security_Guide.pdf](https://www.apple.com/business/docs/iOS_Security_Guide.pdf)
 
+## Tiqr
+
+With the new features introduced in iOS 9, Touch ID could be used to store the _secret_ in a way that is only accessible when the user authenticates using the fingerprint reader. This effectively replaces the PIN that is currently used to encrypt the _secret_ with one of the registered fingertips of the user.
+
 ## More information
 [https://support.apple.com/en-us/HT204587](https://support.apple.com/en-us/HT204587)
