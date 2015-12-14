@@ -1,4 +1,4 @@
-
+Touch ID is a fingerprint recognition feature introduced together with the iPhone 5s. All devices that support Touch ID (iPhone 5s or later, iPad mini 3 or later, iPad Air 2 or later) include a coprocessor called the Secure Enclave, which manages a number of security and encryption related features. Fingerprint data related to TouchID is stored inside the Secure Enclave and is not accessible by the OS or Apps. 
 
 ## Secure Enclave
 
